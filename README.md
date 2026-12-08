@@ -1,3 +1,5 @@
+![Language](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Desktop_·_Console-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/School-Mangment-System-C-?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/School-Mangment-System-C-/main?label=last%20commit)
+
  # School-Mangment-System-by-Shoaib
 📘 Student Management System (C++)
 🧩 Description
@@ -46,3 +48,9 @@ Software Engineering Student 👨‍💻
 🏷️ License
 
 This project is open-source and free to use for learning purposes.
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
